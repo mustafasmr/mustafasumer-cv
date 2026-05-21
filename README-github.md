@@ -15,7 +15,7 @@
 Doğu Akdeniz Üniversitesi Bilişim Sistemleri mezunu. IoT, yapay zeka ve siber güvenlik alanlarında uzmanlaşmak isteyen bir sistem mimarı adayıyım. Kurumsal sistem tasarımından gömülü yazılıma kadar geniş bir yelpazede çalışıyorum.
 
 - 🎓 **Eğitim:** Doğu Akdeniz Üniversitesi - Bilişim Sistemleri Mühendisliği
-- 💼 **Hedef:** Savunma sanayi (ROKETSAN, HAVELSAN, ASELSAN) & teknoloji sektörü
+- 💼 **Hedef:** Savunma sanayi (TOGG, ROKETSAN, HAVELSAN, ASELSAN) & teknoloji sektörü
 - 🌐 **Website:** [mustafasumer.com](https://mustafasumer.com)
 - 📍 **Konum:** Ankara, Türkiye
 
